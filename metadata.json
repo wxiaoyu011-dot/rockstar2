@@ -1,0 +1,7 @@
+{
+  "name": "Banana",
+  "description": "A climbing tracker app to log your sends, view stats, and share betas.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
